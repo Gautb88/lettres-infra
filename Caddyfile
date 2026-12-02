@@ -1,0 +1,5 @@
+# Caddy obtient et renouvelle seul le certificat HTTPS pour le sous-domaine indiqué dans .env
+{$DOMAINE} {
+	encode gzip
+	reverse_proxy listmonk:9000
+}
